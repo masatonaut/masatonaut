@@ -37,10 +37,11 @@ measurable and reproducible.
 
 ## Selected work
 
-| Repository | What it is |
-|---|---|
-| [amr-summarizer-prototype](https://github.com/masatonaut/amr-summarizer-prototype) | Detects factual errors in AI-generated summaries by parsing article and summary into AMR graphs and aligning them (SMATCH-style comparison + Sentence-BERT sentence selection). FastAPI · React · amrlib. BSc thesis prototype. |
-| [docchi](https://github.com/masatonaut/docchi) | Client-only PWA — images are processed in the browser and never sent to a server. Next.js 15 · Serwist. |
+**[amr-summarizer-prototype](https://github.com/masatonaut/amr-summarizer-prototype)** — detects
+factual errors in AI-generated summaries by parsing both the source article and the summary into
+AMR graphs and aligning them, using a SMATCH++-style graph matcher with Sentence-BERT sentence
+selection. FastAPI · amrlib · Penman · NetworkX · React, with a pytest suite. Research prototype
+behind my BSc thesis.
 
 ## Shipped
 
