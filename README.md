@@ -40,7 +40,6 @@ measurable and reproducible.
 | Repository | What it is |
 |---|---|
 | [amr-summarizer-prototype](https://github.com/masatonaut/amr-summarizer-prototype) | Detects factual errors in AI-generated summaries by parsing article and summary into AMR graphs and aligning them (SMATCH-style comparison + Sentence-BERT sentence selection). FastAPI · React · amrlib. BSc thesis prototype. |
-| [masatonaut.dev](https://github.com/masatonaut/masatonaut.dev) | Source for my personal site and the *choimo* micro-tool series. Next.js 15 · Tailwind CSS v4. |
 | [docchi](https://github.com/masatonaut/docchi) | Client-only PWA — images are processed in the browser and never sent to a server. Next.js 15 · Serwist. |
 
 ## Shipped
