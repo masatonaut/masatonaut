@@ -3,8 +3,8 @@
 Software and AI engineer building reliable backend and ML systems.
 
 MSCS student at the **University of Southern California** and Graduate Researcher at the
-**USC Information Sciences Institute (ISI)**, in Jonathan May's group, working on
-language-model evaluation and multi-agent reasoning. Before USC, about four years of
+**USC Information Sciences Institute (ISI)**, working on
+language-model evaluation. Before USC, about four years of
 software engineering across backend, data, cloud, and AI systems — including technical
 lead on production LLM systems for three enterprise client projects.
 
@@ -18,9 +18,6 @@ engineering internships.
 **English → Japanese translation evaluation.** Building evaluation pipelines that combine
 COMET-QE, pairwise LLM judges, seeded A/B randomization, and blind human evaluation, so
 that quality comparisons are reproducible instead of anecdotal.
-
-**Multi-agent social reasoning.** Self-training for language agents using social deduction
-and negotiation games.
 
 **Publication.** Co-author of
 [*Enhancing AMR Parsing with Group Relative Policy Optimization*](https://aclanthology.org/2025.xllm-1.11/),
