@@ -5,8 +5,9 @@ Software and AI engineer building reliable backend and ML systems.
 MSCS student at the **University of Southern California** and Graduate Researcher at the
 **USC Information Sciences Institute (ISI)**, working on
 language-model evaluation. Before USC, about four years of
-software engineering across backend, data, cloud, and AI systems — including technical
-lead on production LLM systems for three enterprise client projects.
+software engineering across backend, data, cloud, and AI systems, including contract AI
+work for several enterprise clients (a hybrid retrieval proof of concept and one app taken
+to release).
 
 Based in Los Angeles. Looking for **Summer 2027** software engineering and AI/ML
 engineering internships.
